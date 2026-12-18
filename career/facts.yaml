@@ -1,0 +1,112 @@
+schema: 1
+updated: "2026-01-01"
+# Functional render settings read by tools/render_cv.py and
+# tools/render_cv_docx.py. Add your own project conventions in your
+# private copy of this file; this public example ships with none.
+render:
+  cv_max_pages: 2
+  cv_formats: ["md", "docx"]
+  cv_certifications: true
+
+identity:
+  name: Your Name
+  headline: "Your Headline | Second Title"
+  target_titles: ["Your Headline", "Second Title"]
+  location: "Your City, Country"
+  open_to: "Role type one, Role type two"
+  email: you@example.com
+  linkedin: "https://www.linkedin.com/in/your-handle"
+  github: "https://github.com/your-github-username"
+
+summary:
+  short: >-
+    One or two line summary with your years of experience, your core skills, and
+    the kind of work you want.
+  long: >-
+    A fuller summary paragraph: years of experience, the kinds of systems you
+    build, the domains you have worked in, and how you work end to end with
+    clients or teams.
+
+experience:
+  - company: Example Company
+    location: "Remote"
+    title: Example Role
+    start: "2023-01"
+    end: present
+    scope: >-
+      One line describing the scope of the role.
+    bullets:
+      - Built an example system with a concrete stack and a qualitative outcome.
+      - Deployed an example system following documented setup steps.
+      - Partnered with stakeholders to turn requirements into production-ready solutions.
+
+  - company: Previous Company
+    location: "Your City"
+    title: Previous Role
+    start: "2021-01"
+    end: "2022-12"
+    bullets:
+      - Delivered an example outcome for the team.
+      - Improved an existing workflow with automation or tooling.
+
+resume_projects:
+  - name: Example Company Project (not on GitHub)
+    stack: [Python, FastAPI, React, PostgreSQL]
+    summary: >-
+      One sentence describing what the project is and who it serves.
+    bullets:
+      - Built the backend API and data layer for an internal tool.
+      - Documented setup and deployment steps for the team.
+    type: fullstack
+    featured: true
+    cv_order: 3
+
+  - name: Example Private Analytics Project
+    stack: [Python, SQL, Dashboard Tool]
+    summary: >-
+      One sentence describing the analysis or dashboard and its audience.
+    type: analytics
+    featured: false
+
+skills:
+  languages:
+    - Python
+    - SQL
+  ml_and_analytics:
+    - Regression
+    - Classification
+    - Time Series Forecasting
+    - Pandas
+    - NumPy
+  genai_and_automation:
+    - Generative AI and LLMs
+    - Prompt Engineering
+    - Workflow Automation
+  frameworks_and_tools:
+    - FastAPI
+    - Docker
+    - Git
+    - GitHub Actions and CI/CD
+  cloud_and_data:
+    - Cloud Platforms
+    - ETL Pipelines
+    - Data Modeling
+  bi_and_visualization:
+    - Power BI
+    - Plotly Dash
+
+education:
+  - degree: "M.Sc., Your Field"
+    institution: "Your University"
+    start: "2020"
+    end: "2022"
+
+certifications:
+  - {name: "Example Certification", issuer: "Example Issuer", year: "2024", featured: true}
+  - {name: "Another Certification", issuer: "Another Issuer", year: "2023", featured: false}
+
+languages: [English]
+
+open_questions:
+  - "Example: confirm the issuer name on certification X."
+  - "Example: decide whether to show certifications on the CV."

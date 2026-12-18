@@ -1,0 +1,29 @@
+# Public project list template.
+# Copy to career/projects.yaml in your project.
+# tools/sync_github.py regenerates repository fields from the GitHub API
+# and preserves curated fields: title, stack, summary when marked manual,
+# bullets, featured, cv_order, and category.
+
+username: "your-github-username"
+generated: "YYYY-MM-DDTHH:MM:SSZ"
+source: "https://api.github.com/users/your-github-username/repos"
+count: 1
+projects:
+  - name: "example-repo"
+    title: "Example Repo"
+    url: "https://github.com/your-github-username/example-repo"
+    summary: "Grounded summary from the repository README."
+    summary_manual: false
+    description: "Repository description from GitHub."
+    topics: []
+    stack: []
+    bullets: []
+    language: "Python"
+    stars: 0
+    forked: false
+    homepage: ""
+    created: "YYYY-MM-DD"
+    pushed: "YYYY-MM-DD"
+    featured: false
+    cv_order: 0
+    category: ""

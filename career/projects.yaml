@@ -1,0 +1,43 @@
+username: your-github-username
+generated: "2026-01-01T00:00:00Z"
+source: https://api.github.com/users/your-github-username/repos
+count: 2
+projects:
+  - name: example-ml-project
+    title: Example ML Project
+    url: https://github.com/your-github-username/example-ml-project
+    summary: Example ML project that predicts an outcome from tabular data with a documented training pipeline and a small demo app.
+    summary_manual: true
+    description: Example ML project repository.
+    topics: [machine-learning, python]
+    stack: [Python, scikit-learn, FastAPI, Docker]
+    bullets:
+      - Built a reproducible training pipeline with feature engineering and evaluation.
+      - Served predictions through a FastAPI endpoint containerized with Docker, with documented deployment steps.
+    language: Python
+    stars: 0
+    forked: false
+    homepage: ""
+    created: "2025-01-01"
+    pushed: "2025-02-01"
+    featured: true
+    cv_order: 1
+    category: ml
+  - name: example-side-project
+    title: ""
+    url: https://github.com/your-github-username/example-side-project
+    summary: A small side project. Add a clear GitHub description or a curated summary.
+    summary_manual: false
+    description: A small side project.
+    topics: []
+    stack: []
+    bullets: []
+    language: JavaScript
+    stars: 0
+    forked: false
+    homepage: ""
+    created: "2024-12-01"
+    pushed: "2024-12-15"
+    featured: false
+    cv_order: 0
+    category: ""

@@ -1,0 +1,25 @@
+# Local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Private knowledge base data - never publish filled-in copies.
+# The fictional example files under career/ are tracked on purpose
+# so the tools run out of the box. Move real data to a private repo.
+career/contact.yaml
+career/resumes.md
+REDACTION_REPORT.md
+archive/
+without_phone_number_resumes/
+
+# Generated outputs
+output/
+
+# Raw source documents dropped in the root for redaction
+*.pdf
